@@ -1,0 +1,18 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+@import url("styles/header.css");
+
+
+:root {
+    --body-fundo-color: #EDEDE9;
+    --card-fundo-color: #D6CCC2;
+    --titulo-color: #583101;
+    --texto-color: #774936;
+    --fonte: "Bricolage Grotesque", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    font-family: var(--fonte);
+    background-color: var(--body-fundo-color);
+}
